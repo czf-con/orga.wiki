@@ -5,6 +5,7 @@
 **orgaisational**
 - [ ] add to orga group chat
 - [ ] add to github org
+- [ ] add to shared goog drive
 - [ ] (hold) add to orga mailing list 
 
 **etc**
