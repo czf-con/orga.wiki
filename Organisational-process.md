@@ -20,7 +20,7 @@ Places to persist information:
 - **organisational github issues**: for actionable items or discussions that will lead to actionable items.
 - **organisational github wiki**: for copypasta checklists and historical information. bias towards documenting in github wiki, because it is transparent and everyone (the internet) can see it
 - **organisational github repo**: for processes that we think should be forkable, we will eventually migrate into this repo as a readme. (example: playbooks)
-- **google drive**: for documents with sensitive information (e.g. personal contact info), documents that would benefit from speedy real-time collaboration, long-form docs (e.g. playbooks)
+- **google drive**: for documents with sensitive information (e.g. personal contact info), documents that would benefit from speedy real-time collaboration, long-form docs (e.g. playbooks, metazines)
 
 ### Communication
 
